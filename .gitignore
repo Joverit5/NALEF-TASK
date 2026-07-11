@@ -1,0 +1,34 @@
+#Entornos virtuales
+.venv/
+venv/
+env/
+
+#  Jupyter
+checkpoints/
+
+#  Logs
+*.log
+
+#  Variables de entorno
+.env
+
+#  VS Code
+.vscode/
+
+# Datos pesados 
+train_images/
+data/
+datasets/
+
+#  Modelos (opcional)
+*.pt
+*.pth
+*.ckpt
+
+#  Imágenes generadas
+outputs/
+runs/
+
+#  OS
+.DS_Store
+Thumbs.db
